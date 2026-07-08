@@ -7,7 +7,7 @@ import uploadRoutes from "./routes/uploadRoutes.js";
 const app = express();
 const port = Number(process.env.PORT || 4000);
 
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || "http://localhost:3000" }));
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || "https://groweasy-mu.vercel.app" }));
 app.use(express.json({ limit: "1mb" }));
 
 app.get("/health", (_req, res) => {
