@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# environment files
+.env
+.env.*
+client/.env
+client/.env.*
+server/.env
+server/.env.*
+!.env.example
+!client/.env.example
+!client/.env.local.example
+!server/.env.example
+
+# build output
+dist/
+client/dist/
+server/dist/
+.next/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# test and cache output
+coverage/
+.vite/
+client/.vite/
+server/.vite/
+
+# uploads and local runtime files
+uploads/
+server/uploads/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
