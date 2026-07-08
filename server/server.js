@@ -14,6 +14,10 @@ app.get("/health", (_req, res) => {
   res.json({ ok: true });
 });
 
+app.get("/", (req, res) => {
+  res.send("Backend is running 🚀");
+});
+
 app.use("/api/upload", uploadRoutes);
 
 app.use((error, _req, res, _next) => {
